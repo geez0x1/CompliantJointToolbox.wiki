@@ -10,4 +10,8 @@ The list below contains major tasks to be done soon prior to publication of the 
 2. Add global concept documentation
 3. Set up unit test framework
 4. Remove inconsistencies in the code (naming, function calls, etc.), check modifications against unit tests
-5. Create some examples
+5. Create examples and tutorial
+    a. Single joint with some controller (simplest example)
+    b. Drive a robot from the Robotics Toolbox by Peter Corke (how to connect with RTB)
+6. Fix Headers in existing files (wrong license information, consistent headers), use genericJoint.m as example
+
