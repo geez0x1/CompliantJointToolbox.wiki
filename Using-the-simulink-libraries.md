@@ -1,4 +1,3 @@
-## Using the simulink libraries
 The Compliant Joint Toolbox comes with a Simulink library that consists of three parts:
 
 1. **Joint models**: using the built [joint model classes](https://github.com/geez0x1/CompliantJointToolbox/wiki/Class-overview) for their parameters and dynamics functions.
