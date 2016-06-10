@@ -3,4 +3,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas dapibus nisl i
 
 ![]( CompliantJointToolbox/doc/CompliantJointToolbox_classes.svg )
 
-[[https://github.com/geez0x1/CompliantJointToolbox/doc/CompliantJointToolbox_classes.svg|alt=Class_overview]]
+[[https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CompliantJointToolbox_classes.svg|alt=Class_overview]]
