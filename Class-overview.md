@@ -1,4 +1,6 @@
 ## The JointBuilder class, genericJoint and generated joint classes
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas dapibus nisl id ornare congue. Curabitur sed mattis arcu. Sed et dapibus nulla. Suspendisse venenatis erat a dui varius, ac ornare velit luctus. Praesent condimentum ornare metus, et ultrices lorem venenatis et. Nullam lobortis nisl quis mi feugiat condimentum.
+To build joint models, this library uses an approach similar to the so-called factory design pattern. The `jointBuilder` class builds a new class, based on the specified parameters, linear model name and (optional) nonlinear model(s) and an optional user-defined class name. The newly-created class (e.g. `My_new_joint`) is derived from a generic joint class `genericJoint`, thus inheriting all of its functionality. Depending on the chosen models, the class implements different dynamics functions.
+
+The diagram below presents an overview of the `jointBuilder` class and the resulting built classes.
 
 [[https://cdn.rawgit.com/geez0x1/CompliantJointToolbox/master/doc/CompliantJointToolbox_classes.svg|alt=Class overview]]
