@@ -6,7 +6,6 @@ This is work that has just started off and is under heavy development. Expect fu
 ## TODO
 The list below contains major tasks to be done soon prior to publication of the toolbox.
 
-* Add individual function documentation
 * Add global concept documentation (graphics)
 * Set up unit test framework
 * Remove inconsistencies in the code (naming, function calls, etc.), check modifications against unit tests
