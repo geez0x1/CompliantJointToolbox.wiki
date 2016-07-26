@@ -9,7 +9,7 @@ Model outputs and controller inputs use a consistent `jointBus` interface such t
 [[https://cdn.rawgit.com/geez0x1/CompliantJointToolbox/master/doc/CompliantJointToolbox_Simulink_Library.svg|alt=Compliant Joint Toolbox Simulink Library]]
 
 ### Models
-There is one unified joint block provided, based on current-controlled joints, with a `motorCurrent` input and `jointBus` output that provides the various measurements. The mask provides the following options:
+There is one unified joint block provided, based on current-controlled joints, with `motorCurrent [A]` and `tau_e [Nm]` (external interaction torque) inputs and `jointBus` output that provides the various measurements. The mask provides the following options:
 
 - Joint object (class name);
 - Velocity and torque low-pass filter cut-off frequencies;
