@@ -14,6 +14,7 @@ There is one unified joint block provided, based on current-controlled joints, w
 - Joint object (class name);
 - Velocity and torque low-pass filter cut-off frequencies;
 - Input and output delay in number of samples;
+- Measurement quantization;
 - Input and output noise with adjustable variances.
 
 ### Controllers
