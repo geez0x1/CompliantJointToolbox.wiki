@@ -1,4 +1,3 @@
-## TODO
 The list below contains major tasks to be done soon prior to publication of the toolbox.
 
 * Add global concept documentation (graphics)
