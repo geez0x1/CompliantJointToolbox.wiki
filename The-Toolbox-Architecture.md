@@ -43,4 +43,4 @@ The controllers are implemented in discrete time masked Simulink blocks and use 
 The contents of the block library are summarized in the figure below.
 
 
-[[https://cdn.rawgit.com/geez0x1/CompliantJointToolbox/wiki/figures/SimulinkLibrary.svg|alt=CJT Simulink Block Library]]
+![CJT Simulink Block Library](https://geez0x1/CompliantJointToolbox/wiki/figures/SimulinkLibrary.png)
