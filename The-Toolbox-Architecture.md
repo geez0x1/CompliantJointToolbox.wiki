@@ -28,14 +28,19 @@ By default, the *Compliant Joint Toolbox* locates parameter sets in the director
 
 The `datasheetGenerator` is an independent module that provides public method interface to create figures displaying the actuator characteristics such as the torque-speed curve, efficiency curve, torque bandwidth, thermal operation characteristics, etc. The graphs allow the user to investigate and analyse capabilities of an actuator or to compare a whole family of actuators as well as the impact of different dynamic effects on the actuator performance.
 
-Beyond that, the class can generate fully formatted datasheet files for actuator models created by the `jointBuilder`. Therefore it relies on a *LaTeX*-environment installed on the user's machine. The generated datasheets comprise a table listing the parameters of the actuator along with the figures. The datasheet includes descriptions for each individual parameter. 
+Beyond that, the class can generate fully formatted datasheet files for actuator models created by the `jointBuilder`. Therefore it relies on a *LaTeX*-environment installed on the user's machine. The generated datasheets comprise a table listing the parameters of the actuator along with the figures. The datasheet includes descriptions for each individual parameter and plot. 
 
-An example datasheet is looks like this:
+An example datasheet for a joint class called *Example Joint* looks like this:
 ![Example Datasheet](https://github.com/geez0x1/CompliantJointToolbox/wiki/figures/example_datasheet.PNG)
 
 
 # Simulation \& Control
 
-Being a result of research efforts on the modelling, design and control of torque controllable robot actuators, the *Compliant Joint Toolbox* features a Simulink block library implementing state of the art torque controllers. 
+Being a result of research efforts on the modelling, design and control of torque controllable robot actuators, the *Compliant Joint Toolbox* features a Simulink block library providing state of the art torque controllers. 
 
 The controllers are implemented in discrete time masked Simulink blocks and use previously generated joint model classes for their configuration and tuning. This way the Simulink code generation and real-time control features (Mathworks® Real-time and/or Coder Toolboxes required) can be exploited with the *Compliant Joint Toolbox* to rapidly prototype a control system for an experimental hardware setup. 
+
+The contents of the block library are summarized in the figure below.
+
+![CJT Simulink Block Library](https://github.com/geez0x1/CompliantJointToolbox/wiki/figures/SimulinkLibrary.svg)
+
