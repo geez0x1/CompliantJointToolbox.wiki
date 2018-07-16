@@ -1,6 +1,6 @@
 # An Overview
 
-![CJT architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/figures/CJT_Architecture.PNG)
+![CJT architecture](../figures/CJT_Architecture.PNG)
 
 The toolbox architecture is illustrated in the figure above. The *Compliant Joint Toolbox* adopts a variant of the factory pattern to create compliant joint model classes with different dynamic effects and parameter sets. The `jointBuilder` class forms the basis of this creational design. It utilizes the abstract `genericJoint` class as an interface and derives particular actuator model classes from this. The user specifies the compliant joint model or an entire set of different models in terms of physical parameter sets, the actuator topology and the nonlinear dynamics to be incorporated. Next, the user instantiates a `jointBuilder` and calls the `buildJoint` factory method, which implements the compliant joint model classes according to this specification. 
 
@@ -31,7 +31,7 @@ The `datasheetGenerator` is an independent module that provides public method in
 Beyond that, the class can generate fully formatted datasheet files for actuator models created by the `jointBuilder`. Therefore it relies on a *LaTeX*-environment installed on the user's machine. The generated datasheets comprise a table listing the parameters of the actuator along with the figures. The datasheet includes descriptions for each individual parameter and plot. 
 
 An example datasheet for a joint class called *Example Joint* looks like this:
-![Example Datasheet](https://github.com/geez0x1/CompliantJointToolbox/wiki/figures/example_datasheet.PNG)
+![Example Datasheet](../figures/example_datasheet.PNG)
 
 
 # Simulation \& Control
@@ -42,5 +42,5 @@ The controllers are implemented in discrete time masked Simulink blocks and use 
 
 The contents of the block library are summarized in the figure below.
 
-![CJT Simulink Block Library](https://github.com/geez0x1/CompliantJointToolbox/wiki/figures/SimulinkLibrary.svg)
+![CJT Simulink Block Library](../figures/SimulinkLibrary.svg)
 
