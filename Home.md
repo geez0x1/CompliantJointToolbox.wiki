@@ -7,7 +7,7 @@ This Wiki serves as the main resource of documentation for the _Compliant Joint 
 |[Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour) | [Getting Started](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started) | [About](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
 |------------|-----------------|-------|
 |[[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_take_a_tour.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_get_started.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_about.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
-Get an overview over the _Compliant Joint Toolbox_. | Learn how to model, analyze and control your own actuators| A bit of background information. |
+Get an overview over the _Compliant Joint Toolbox_. | Learn how to model, analyse and control your own actuators| A bit of background information. |
 
 ## Questions or Comments?
 If you like the toolbox, share the news with others. If you find bugs, wish to give feedback or have ideas for improvements, share it with us! If you have questions regarding the toolbox, feel free to contact us as well. 
