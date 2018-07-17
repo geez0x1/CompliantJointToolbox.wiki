@@ -25,3 +25,6 @@ Briefly describes how the _Compliant Joint Toolbox_ can be used to interface act
 
 ## [Examples](https://github.com/geez0x1/CompliantJointToolbox/wiki/Inspect-Examples)
 Explains, how to get access to examples and further information.
+
+## [Dependencies](https://github.com/geez0x1/CompliantJointToolbox/wiki/Toolbox-Dependencies)
+Lists dependencies to required MATLAB toolboxes and other software required to use particular features of the _Compliant Joint Toolbox_.
