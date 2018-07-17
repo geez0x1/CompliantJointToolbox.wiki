@@ -10,4 +10,7 @@ This Wiki serves as the main resource of documentation for the _Compliant Joint 
 | Quick start. | Get an overview over the _Compliant Joint Toolbox_.| A bit of background information. |
 
 ## Questions or Comments?
-If you like the toolbox, share the news with others. If you find bugs, wish to give feedback or have ideas for improvements, share it with us! If you have questions regarding the toolbox, feel free to contact us as well. 
+
+* If you like the toolbox, share the news with others. 
+* If you find bugs, wish to give feedback or have ideas for improvements, share it with us! 
+* If you have questions regarding the toolbox, feel free to contact us as well. 
