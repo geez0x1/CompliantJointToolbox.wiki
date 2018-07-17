@@ -82,4 +82,5 @@ jb.purge();
 ```
 
 ## Learn More
+A more advanced code example can be found in the m-file `Take_A_Tour.m' in the toolbox root directory.
 The [Wiki](https://github.com/geez0x1/CompliantJointToolbox/wiki) holds more information on working with the _Compliant Joint Toolbox_ and its features.
