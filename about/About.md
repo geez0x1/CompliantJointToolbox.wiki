@@ -13,6 +13,8 @@ The _Compliant Joint Toolbox_ is available under [GPL-3.0](https://www.gnu.org/l
 
 The _Compliant Joint Toolbox_ supported the study of the dynamics and control of different compliant electrical actuators with integrated torque sensors across arbitrary parameter ranges and investigate the impact of nonlinear phenomena such as friction and ripple. This way, the toolbox has been an essential tool in the preparation of publications modelling, observer design, torque and impedance control. Through this process, the code has reached a certain level of maturity that permits productive use.
 
+The authors hope _Compliant Joint Toolbox_ can catalyse the ongoing discussion on compliant robot actuation, support academic education in the field and contribute to the propulsion of community efforts towards common notions, metrics and benchmarks that ease torque controlled actuation design, comparison and selection across diverse robotic applications. Hence, the motivation to make Compliant Joint Toolbox public.
+
 ## Why we went for MATLAB/Simulink
 
 The _Compliant Joint Toolbox_ is implemented in MATLAB/Simulink, which is a proprietary software suite for technical computing and rapid algorithm prototyping. The MATLAB language is interpreted, requires low learning efforts, ships with numerous state-of-the-art algorithms and visualization tools and therefore has a short time to productivity.
