@@ -10,12 +10,6 @@ The toolbox architecture is illustrated in the figure above. The *Compliant Join
 
 The `genericJoint` class is the virtual class serving as a molding blank for all actuator model classes created by `jointBuilder` class objects. It is a container for all joint parameters, assigns default values to them and defines generic methods to access the joint properties.
 
-For a full description of `genericJoint` properties and , type: 
-
-``` matlab
-doc genericJoint
-``` 
-
 The methods of the `genericJoint` class offer the conversion between discrete and continuous time representations of state space models and transfer functions, transform reflected inertia and friction parameters between motor and load side, compute motor characteristics such as torque-speed slope, no-load speed, stall torque etc. The class can convert between numeric and symbolic model representations, if the Symbolic Math Toolbox™ is available on the user's machine.
 
 # The `jointBuilder` Class
