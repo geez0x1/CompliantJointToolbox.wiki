@@ -1,1 +1,23 @@
-The background story
+## Motivation
+Recent developments in design and control of torque controlled actuators have already lead to remarkable ad-
+vancements in safety, robustness and interaction performance for torque controlled robots and assistive robotic
+devices. Still, the actuator development for the above robots and robotic devices relies heavily on the intuition
+and experience of an engineer than on any rigorous theory. In the author's opinion, literature lacks proper understanding of relevant requirements along with metrics for their quantification to guide this process. Conventional notions (power-density, peak torque, maximum speed, single numbers for bandwidths etc.) are insufficient for new applications that are dominated by physical interaction.
+
+## A Brief History
+The _Compliant Joint Toolbox_ is available under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). It has emerged during the author’s work on actuator modelling, design and control towards solutions for the above actuator design challenges in diverse robotic applications. The toolbox has helped the authors to cope with the variety of actuator configurations they had to consider in terms of e.g. rotor, gearbox and torque sensor combinations during the development of the [WALK-MAN](http://www.walk-man.eu/) and [CENTAURO](http://centauro-project.eu/) robots. 
+
+| [WALK-MAN](http://www.walk-man.eu/) | <img src="http://www.walk-man.eu/images/new-gallery/3B2A0419D.jpg" width="300" alt="WALK-MAN"> |
+|----------------|-------------------|
+| [CENTAURO](http://centauro-project.eu/) | <img src="http://centauro-project.eu/centauro_robot.jpg/@@images/20ef9da9-1078-44fd-a8b2-3331bc54851c.jpeg" width="300" alt="CENTAURO"> |
+
+The _Compliant Joint Toolbox_ supported the study of the dynamics and control of different compliant electrical actuators with integrated torque sensors across arbitrary parameter ranges and investigate the impact of nonlinear phenomena such as friction and ripple. This way, the toolbox has been an essential tool in the preparation of publications modelling, observer design, torque and impedance control. Through this process, the code has reached a certain level of maturity that permits productive use.
+
+## Why we went for MATLAB/Simulink
+
+The _Compliant Joint Toolbox_ is implemented in MATLAB/Simulink, which is a proprietary software suite for technical computing and rapid algorithm prototyping. The MATLAB language is interpreted, requires low learning efforts, ships with numerous state-of-the-art algorithms and visualization tools and therefore has a short time to productivity.
+
+The Python language shares most of the features above. Being non-proprietary, Python would have been the author’s preferred choice to implement Compliant Joint Toolbox and make it available to the community entirely for free. However, the crucial aspect that has triggered the decision against a purely non-proprietary solution is the lack
+of a mature and sufficiently powerful open alternative for the features offered by the Simulink Real-Time Toolbox.
+It offers the chance to quickly interface with the actuator hardware based on standard industrial protocols. This
+allows to rapidly develop, deploy, tune and test models and controllers on different actuator hardware and even with the actuator hardware-in-the-loop. Minimizing the time and effort required to port developed concepts from simulation to experiments, improves realism in research.
