@@ -1,15 +1,21 @@
-# Torque-Speed Diagram
-The torque-speed diagram is frequently used to obtain an overview over the actuator capabilities. It illustrates the steady state operation (no acceleration) of the actuator when supplied with the rated voltage V_0. The available supply voltage is used to produce the motor current and to compensate for the back-emf voltage induced by the spinning motor. This results in the torque-speed boundary indicated by the solid black line in the figure above. The boundary connects the No-Load point characterized by the no-load torque τ_NL and the no-load speed dθ_NL with the stall point at the stall torque τ_Stall.  The intersection with the rated torque limit τ_R (blue dashed line) is the rated operating point. The speed at this point along the line is the rated speed dθ_R. The product of the two quantities is the rated mechanical power P_R,M. Operating points with a delivered mechanical power equal to the rated power are connected by a solid blue line. 
+This section gives an overview over the capabilities of the _Compliant Joint Toolbox_ for the analysis of compliant joint actuator models.
 
-The diagram indicates the rated operating range as blue shaded area. The amount of electrically generated torque required to overcome friction is illustrated as red shaded area.
-The intersection of the torque-speed boundary with the peak torque τ_max (red dashed line) defines the peak operating point. The product with the speed at this point defines the peak mechanical power (red solid curve).
+# Numeric Analysis
+The `genericJoint` class builds upon the MATLAB core capabilities for numeric system analysis via transfer functions and state space systems in continuous and discrete time domain. The benefit offered by the _Compliant Joint Toolbox_ is to waive the need to manually equate and insert the model parameters into the corresponding built-in MATLAB functions (tf, ss, etc.). Using the generated classes _Compliant Joint Toolbox_ offers direct access to the transfer functions and state-space matrices in continuous and discrete time domain through a single line of code, independent of the actually selected model structure. This enables the quick switching and comparison of transfer functions or state-space matrices for different model structures and parameter sets. 
 
-The true actuator behaviour varies from the depicted nominal diagram due to parameter tolerances (winding resistance, torque constant, friction) and thermal influences (friction, permanent magnet properties) on the torque generation. 
-Since the diagram ignores acceleration and deceleration of the actuator shaft, torque and speed reserves should be considered when choosing a motor based on this diagram. 
+See the [Linear Analysis Example](https://github.com/geez0x1/CompliantJointToolbox/wiki/Linear-Analysis-Example) for more details.
 
-# Efficiency Diagram
+# Symbolic Analysis
+With the Symbolic Math Toolbox™ installed, the _Compliant Joint Toolbox_ offers to inspect the dynamics also in symbolic form. This eases the analytical understanding of how individual parameters affect the dynamics. Implementationwise, the _Compliant Joint Toolbox_ offers the `genericJoint` methods `makeSym` and `makeNum` to convert
+instances of joint models between numeric and symbolic representations. An example for symbolic analysis features is provided [here](https://github.com/geez0x1/CompliantJointToolbox/wiki/Symbolic-Analysis-Example).
 
-# Thermal Operation Characteristics
+# Analysis Plots & Datasheet Generation
 
-# Torque-Bandwidth Map
+The `datasheetGenerator` class is instantiated for a given joint class and implements a public method interface to draw analysis plots illustrating [torque-speed](https://github.com/geez0x1/CompliantJointToolbox/wiki/Torque-Speed-Diagram) and [efficiency diagrams](https://github.com/geez0x1/CompliantJointToolbox/wiki/Efficiency-Diagram), [thermal characteristics](https://github.com/geez0x1/CompliantJointToolbox/wiki/Thermal-Operation-Characteristics) as well as the
+[torque-bandwidth maps](https://github.com/geez0x1/CompliantJointToolbox/wiki/Torque-Bandwidth-Map) introduced in [4]. Provided, that a LaTeX installation is present on the user’s computer, the
+`datasheetGenerator` class can assemble the above plots into a datasheet PDF file summarizing the properties of for
+the respective actuator. For more details, an [example](https://github.com/geez0x1/CompliantJointToolbox/wiki/Datasheetgenerator-Example) explains the usage of the `datasheetGenerator` class.
 
+The figure below depicts an example datasheet that has been generated with the _Compliant Joint Toolbox_.
+
+![Example Datasheet](https://github.com/geez0x1/CompliantJointToolbox/wiki/images/example_datasheet.PNG)
