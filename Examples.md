@@ -1,1 +1,1 @@
-### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour) -> Access to Examples
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Technical Documentation](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation) -> Access to Examples
