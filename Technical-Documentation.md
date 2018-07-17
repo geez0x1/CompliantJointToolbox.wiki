@@ -1,4 +1,4 @@
-### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> Take a Tour
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> Technical Documentation
 
 The following pages provide an overview over the features and basic principles of the _Compliant_Joint_Toolbox_. 
 
