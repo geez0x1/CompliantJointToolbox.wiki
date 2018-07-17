@@ -1,3 +1,5 @@
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour) -> The Toolbox Architecture
+
 # An Overview
 
 ![CJT architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/images/CJT_Architecture.PNG)
