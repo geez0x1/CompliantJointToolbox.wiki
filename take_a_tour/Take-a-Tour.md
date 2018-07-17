@@ -9,7 +9,7 @@ of a mature and sufficiently powerful open alternative for the features offered 
 It offers the chance to quickly interface with the actuator hardware based on standard industrial protocols. This
 allows to rapidly develop, deploy, tune and test models and controllers on different actuator hardware and even with the actuator hardware-in-the-loop. Minimizing the time and effort required to port developed concepts from simulation to experiments, improves realism in research.
 
-The tour has the following outline:
+The remainder of this tour has the following outline:
 
 ## [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
 This section of the Wiki introduces the reader into the basic design concept behind the _Compliant Joint Toolbox_ along with its core modules.
