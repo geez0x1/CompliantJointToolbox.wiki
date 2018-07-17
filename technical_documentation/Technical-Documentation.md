@@ -5,6 +5,9 @@ The following pages provide an overview over the features and basic principles o
 ## [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
 This section of the Wiki introduces the reader into the basic design concept behind the _Compliant Joint Toolbox_ along with its core modules.
 
+## [Parameter Files](https://github.com/geez0x1/CompliantJointToolbox/wiki/Parameter-Files)
+Introduction on how to use _Compliant Joint Toolbox_ parameter files.
+
 ## [Directory Structure](https://github.com/geez0x1/CompliantJointToolbox/wiki/Directory-Structure)
 Explains how the toolbox is organized in different directories.
 
