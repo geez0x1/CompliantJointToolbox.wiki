@@ -1,4 +1,4 @@
-**Take a Tour**
+[**Technical Documentation**](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation)
 - [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
 - [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
 - [Interfacing with Hardware](https://github.com/geez0x1/CompliantJointToolbox/wiki/Interfacing-with-Hardware)
