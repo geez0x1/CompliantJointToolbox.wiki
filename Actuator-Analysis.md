@@ -16,6 +16,6 @@ The `datasheetGenerator` class is instantiated for a given joint class and imple
 `datasheetGenerator` class can assemble the above plots into a datasheet PDF file summarizing the properties of for
 the respective actuator. For more details, an [example](https://github.com/geez0x1/CompliantJointToolbox/wiki/Datasheetgenerator-Example) explains the usage of the `datasheetGenerator` class.
 
-The figure below depicts an example datasheet.
+The figure below depicts an example datasheet that has been generated with the _Compliant Joint Toolbox_.
 
 ![Example Datasheet](https://github.com/geez0x1/CompliantJointToolbox/wiki/images/example_datasheet.PNG)
