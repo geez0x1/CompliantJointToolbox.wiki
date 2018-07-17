@@ -1,1 +1,1 @@
-### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour) -> Interfacing with Hardware
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Technical Documentation](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation) -> Interfacing with Hardware
