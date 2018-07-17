@@ -1,0 +1,3 @@
+![Efficiency Diagram](https://github.com/geez0x1/CompliantJointToolbox/wiki/images/Efficiency.PNG)
+
+The actuator efficiency varies with the operating point as visible in the figure. BLDC motors display a single efficiency maximum. The efficiency at very low torques is poor, because most of the generated mechanical power is used to overcome friction. The efficiency also drops for very high torques, where electrical losses dominate. 
