@@ -1,0 +1,1 @@
+The following example below uses the `Example_Joint` class generated in the previously and demonstrates, how to obtain the transfer functions and state-space models.
