@@ -17,4 +17,8 @@ This section of the Wiki introduces the reader into the basic design concept beh
 ## [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
 This section of the Wiki explains, how the _Compliant Joint Toolbox_ can be used for model based analysis and control development of compliant actuators. 
 
-## [Examples]()
+## [Interfacing with Hardware](https://github.com/geez0x1/CompliantJointToolbox/wiki/Interfacing-with-Hardware)
+Briefly describes how the _Compliant Joint Toolbox_ can be used to interface actuator hardware.
+
+## [Examples](https://github.com/geez0x1/CompliantJointToolbox/wiki/Inspect-Examples)
+Explains, how to get access to examples and further information.
