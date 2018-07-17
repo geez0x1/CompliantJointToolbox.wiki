@@ -21,3 +21,16 @@ The Python language shares most of the features above. Being non-proprietary, Py
 of a mature and sufficiently powerful open alternative for the features offered by the Simulink Real-Time Toolbox.
 It offers the chance to quickly interface with the actuator hardware based on standard industrial protocols. This
 allows to rapidly develop, deploy, tune and test models and controllers on different actuator hardware and even with the actuator hardware-in-the-loop. Minimizing the time and effort required to port developed concepts from simulation to experiments, improves realism in research.
+
+## Publications
+* Baccelliere, Lorenzo, et al. "Development of a human size and strength compliant bi-manual platform for realistic heavy manipulation tasks." Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on. IEEE, 2017. [[link](https://www.researchgate.net/profile/Navvab_Kashiri/publication/317615984_Development_of_a_Human_Size_and_Strength_Compliant_Bi-Manual_Platform_for_Realistic_Heavy_Manipulation_Tasks/links/597af8c5a6fdcc61bb40629b/Development-of-a-Human-Size-and-Strength-Compliant-Bi-Manual-Platform-for-Realistic-Heavy-Manipulation-Tasks.pdf)]
+
+* Malzahn, Jörn, et al. "What is the torque bandwidth of this actuator?." Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on. IEEE, 2017. [[link](https://ieeexplore.ieee.org/abstract/document/8206351/)]
+
+* Roozing, Wesley, et al. "On the Stiffness Selection for Torque-Controlled Series-Elastic Actuators." IEEE Robot. Autom. Lett 2 (2017): 2255-2262. [[link](https://ieeexplore.ieee.org/iel7/7083369/7339444/07976385.pdf)]
+
+* Tsagarakis, Nikos G., et al. "WALK‐MAN: A High‐Performance Humanoid Platform for Realistic Environments." Journal of Field Robotics 34.7 (2017): 1225-1259. [[link](https://www.researchgate.net/profile/Dimitrios_Kanoulas/publication/308972040_WALK-MAN_A_High_Performance_Humanoid_Platform_for_Realistic_Environments/links/595bc8d6a6fdcc36b4dc3ecb/WALK-MAN-A-High-Performance-Humanoid-Platform-for-Realistic-Environments.pdf)]
+
+* Roozing, Wesley, et al. "Comparison of open-loop and closed-loop disturbance observers for series elastic actuators." Intelligent Robots and Systems (IROS), 2016 IEEE/RSJ International Conference on. IEEE, 2016. [[link](https://ieeexplore.ieee.org/abstract/document/7759565/)]
+
+
