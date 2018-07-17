@@ -1,1 +1,0 @@
-The following example below uses the `Example_Joint` class generated in a [previous example](https://github.com/geez0x1/CompliantJointToolbox/wiki/Model-Generation-Example) and demonstrates, how to obtain the transfer functions and state-space models.
