@@ -1,0 +1,1 @@
+The following example looks again into the transfer function of the previous example, but this time in symbolic form.
