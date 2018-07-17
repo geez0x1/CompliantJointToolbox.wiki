@@ -11,6 +11,6 @@ allows to rapidly develop, deploy, tune and test models and controllers on diffe
 
 The tour has the following outline:
 
-- [The toolbox architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
+- [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
 - [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
 - 
