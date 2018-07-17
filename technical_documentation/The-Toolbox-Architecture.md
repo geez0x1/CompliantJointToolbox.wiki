@@ -1,4 +1,4 @@
-### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Technical Doocumentation](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation) -> The Toolbox Architecture
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Technical Documentation](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation) -> The Toolbox Architecture
 
 # An Overview
 
