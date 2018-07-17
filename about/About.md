@@ -24,7 +24,7 @@ of a mature and sufficiently powerful open alternative for the features offered 
 It offers the chance to quickly interface with the actuator hardware based on standard industrial protocols. This
 allows to rapidly develop, deploy, tune and test models and controllers on different actuator hardware and even with the actuator hardware-in-the-loop. Minimizing the time and effort required to port developed concepts from simulation to experiments, improves realism in research.
 
-## The authors
+## The Authors
 The authors, [Jörn Malzahn](https://www.iit.it/people/jorn-malzahn) and [Wesley Roozing](https://www.iit.it/people/wesley-roozing), are Post-Docs at the Italian Institute of Technology in Genoa, Italy.
 
 
