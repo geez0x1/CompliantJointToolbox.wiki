@@ -1,3 +1,5 @@
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> Getting Started
+
 ## Obtain the Toolbox
 
 If you have `git` installed on your machine, chose a directory, where you wish to keep the _Compliant Joint Toolbox_ code. In that directory call:
