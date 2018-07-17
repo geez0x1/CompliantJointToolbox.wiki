@@ -4,9 +4,9 @@ This Wiki serves as the main resource of documentation for the _Compliant Joint 
 **Note**: The toolbox is under active development, so stay tuned and expect changes here.
 
 ## Quick Navigation
-|[Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take_a_Tour) | [Getting Started](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started) | [About](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
+|[Take a Tour](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour) | [Getting Started](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started) | [About](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
 |------------|-----------------|-------|
-|[[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_take_a_tour.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take_a_Tour)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_get_started.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_about.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
+|[[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_take_a_tour.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Take-a-Tour)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_get_started.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started)  |  [[[https://github.com/geez0x1/CompliantJointToolbox/wiki/images/btn_about.png]]](https://github.com/geez0x1/CompliantJointToolbox/wiki/About) |
 Get an overview over the _Compliant Joint Toolbox_. | Learn how to model, analyse and control your own actuators| A bit of background information. |
 
 ## Questions or Comments?
