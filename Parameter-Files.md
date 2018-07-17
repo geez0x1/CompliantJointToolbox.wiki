@@ -23,3 +23,9 @@ params.('I_l') = 1.137000e-04;
 params.('k_b') = 21000;     
 
 ```
+
+For a complete list and of all parameters that can be specified in parameter files refer to the doc pages of the `genericJoint` class by typing:
+
+```
+doc genericJoint
+```
