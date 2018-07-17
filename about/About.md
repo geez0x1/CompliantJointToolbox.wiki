@@ -24,6 +24,10 @@ of a mature and sufficiently powerful open alternative for the features offered 
 It offers the chance to quickly interface with the actuator hardware based on standard industrial protocols. This
 allows to rapidly develop, deploy, tune and test models and controllers on different actuator hardware and even with the actuator hardware-in-the-loop. Minimizing the time and effort required to port developed concepts from simulation to experiments, improves realism in research.
 
+## The authors
+The authors, [Jörn Malzahn](https://www.iit.it/people/jorn-malzahn) and [Wesley Roozing](https://www.iit.it/people/wesley-roozing), are Post-Docs at the Italian Institute of Technology in Genoa, Italy.
+
+
 ## Publications
 * Baccelliere, Lorenzo, et al. "Development of a human size and strength compliant bi-manual platform for realistic heavy manipulation tasks." Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on. IEEE, 2017. [[link](https://www.researchgate.net/profile/Navvab_Kashiri/publication/317615984_Development_of_a_Human_Size_and_Strength_Compliant_Bi-Manual_Platform_for_Realistic_Heavy_Manipulation_Tasks/links/597af8c5a6fdcc61bb40629b/Development-of-a-Human-Size-and-Strength-Compliant-Bi-Manual-Platform-for-Realistic-Heavy-Manipulation-Tasks.pdf)]
 
