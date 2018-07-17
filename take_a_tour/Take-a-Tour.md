@@ -1,4 +1,4 @@
-### Home -> Take a Tour
+### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> Take a Tour
 
 The following pages provide an overview over the features and basic principles of the _Compliant_Joint_Toolbox_. 
 
@@ -11,6 +11,10 @@ allows to rapidly develop, deploy, tune and test models and controllers on diffe
 
 The tour has the following outline:
 
-- [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
-- [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
-- 
+## [The Toolbox Architecture](https://github.com/geez0x1/CompliantJointToolbox/wiki/The-Toolbox-Architecture)
+This section of the Wiki introduces the reader into the basic design concept behind the _Compliant Joint Toolbox_ along with its core modules.
+
+## [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
+This section of the Wiki explains, how the _Compliant Joint Toolbox_ can be used for model based analysis and control development of compliant actuators. 
+
+## [Examples]()
