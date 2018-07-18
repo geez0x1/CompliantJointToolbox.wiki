@@ -8,5 +8,6 @@
 * [A Brief History](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#a-brief-history)
 * [Why we went for MATLAB/Simulink](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#why-we-went-for-matlabsimulink)
 * [The Authors](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#the-authors)
+* [Citing the _Compliant Joint Toolbox_](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#citing-the-compliant-joint-toolbox)
 * [Publications](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#publications)
 
