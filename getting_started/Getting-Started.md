@@ -11,7 +11,7 @@ git clone https://github.com/geez0x1/CompliantJointToolbox
 If you do not have `git` installed on your machine, we recommend to get it. See e.g.: [[https://git-scm.com/downloads]]. Alternatively you can download the toolbox in a [ZIP-file](https://github.com/geez0x1/CompliantJointToolbox/archive/master.zip).
 
 ## Set Up the Toolbox Path
-Start MATLAB and change the working directory to the _Compliant Joitn Toolbox_ root directory. There you will find an m-file:
+Start MATLAB and change the working directory to the _Compliant Joint Toolbox_ root directory. There you will find an m-file:
 
 ``` matlab
 setCJTPaths.m
