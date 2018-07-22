@@ -1,6 +1,5 @@
 ## Motivation
-Recent developments in design and control of torque controlled actuators have already lead to remarkable ad-
-vancements in safety, robustness and interaction performance for torque controlled robots and assistive robotic
+Recent developments in design and control of torque controlled actuators have already lead to remarkable advancements in safety, robustness and interaction performance for torque controlled robots and assistive robotic
 devices. Still, the actuator development for the above robots and robotic devices relies heavily on the intuition
 and experience of an engineer than on any rigorous theory. In the author's opinion, literature lacks proper understanding of relevant requirements along with metrics for their quantification to guide this process. Conventional notions (power-density, peak torque, maximum speed, single numbers for bandwidths etc.) are insufficient for new applications that are dominated by physical interaction.
 
