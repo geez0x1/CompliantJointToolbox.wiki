@@ -30,11 +30,11 @@ The joint builder mostly works using the well-known factory design pattern, comb
 and then calling the `buildJoint` method:
     
 ``` matlab
-   jb.buildJoint('parameters_name', ...
-                      'linear_model_name',...
-                      '{optional_nonlinear_model(s)}',...
-                      'optional_electrical_model', 
-                      'My_joint_name');
+   jb.buildJoint(   'parameters_name', ...
+                    'linear_model_name', ...
+                    '{optional_nonlinear_model(s)}', ...
+                    'optional_electrical_model', 
+                    'My_joint_name');
 ```
     
 which will construct a new joint class with name `My_joint_name`, parameters from `params/parameters_name.m`, reference a linear dynamics model `model/linear/linear_model_name.m`, use nonlinear models specified by a string (one) or a cell of strings (multiple), from `model/nonlinear/`, and use electrical dynamics model `electricalDynamicsName` from `model/electrical/`. The resulting file `build/My_joint_name.m` will contain your joint class definition.
@@ -52,12 +52,11 @@ jb = jointBuilder;
 %% Build joint model classes
 % A model of a TREE Robotics Pomegranate actuator with 9 kNm/rad sensor stiffness Coulomb friction as well as
 % electric dynamics including winding inductance and rigid gearbox.
-jb.buildJoint('cjt_Pomegranate_160_9000', ... parameters
-    'rigid_gearbox', ... linear dynamics
-    {'coulomb',...  {nonlinear
-    'viscous_asym'}, ... dynamics}
-    'electric_dyn',... electro-dynamics
-    'My_Pomegranate');  % class name
+jb.buildJoint(  'cjt_Pomegranate_160_9000', ...    % parameters
+                'rigid_gearbox', ...               % linear dynamics
+                {'coulomb', 'viscous_asym'},       % nonlinear dynamics
+                'electric_dyn', ...                % electro-dynamics
+                'My_Pomegranate');                 % class name
 ```
 
 ```
