@@ -12,4 +12,4 @@
 * [The Authors](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#the-authors)
 * [Citing the _Compliant Joint Toolbox_](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#citing-the-compliant-joint-toolbox)
 * [Publications](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#publications)
-
+* [Acknowledgements](https://github.com/geez0x1/CompliantJointToolbox/wiki/About#acknowledgements)
