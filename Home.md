@@ -1,4 +1,7 @@
 ## Welcome to the _Compliant Joint Toolbox_
+
+<a href="https://github.com/geez0x1/CompliantJointToolbox/wiki/About"><img src="https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CJT_logo.svg" alt="Getting Started" width="150px"></a>  
+
 This Wiki serves as the main resource of documentation for the _Compliant Joint Toolbox_ (_CJT_) besides the in code doc text.
 
 **Note**: The toolbox is under active development, so stay tuned and expect changes here.
