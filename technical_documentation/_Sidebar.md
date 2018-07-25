@@ -1,3 +1,5 @@
+  <a href="https://github.com/geez0x1/CompliantJointToolbox/wiki/About"><img src="https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CJT_logo.svg" alt="Getting Started" width="150px"></a>  
+  
 [**Getting Started**](https://github.com/geez0x1/CompliantJointToolbox/wiki/Getting-Started)
 
 [**Technical Documentation**](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation)
