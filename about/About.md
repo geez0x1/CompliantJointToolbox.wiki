@@ -40,6 +40,8 @@ If you are using the _Compliant Joint Toolbox_ in your work, please reference it
 ```
 
 ## Publications
+The following works have used and contributed to the current state of the _Compliant Joint Toolbox_:
+
 * Baccelliere, Lorenzo, et al. "Development of a human size and strength compliant bi-manual platform for realistic heavy manipulation tasks." Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on. IEEE, 2017. [[link](https://www.researchgate.net/profile/Navvab_Kashiri/publication/317615984_Development_of_a_Human_Size_and_Strength_Compliant_Bi-Manual_Platform_for_Realistic_Heavy_Manipulation_Tasks/links/597af8c5a6fdcc61bb40629b/Development-of-a-Human-Size-and-Strength-Compliant-Bi-Manual-Platform-for-Realistic-Heavy-Manipulation-Tasks.pdf)]
 
 * Malzahn, Jörn, et al. "What is the torque bandwidth of this actuator?." Intelligent Robots and Systems (IROS), 2017 IEEE/RSJ International Conference on. IEEE, 2017. [[link](https://ieeexplore.ieee.org/abstract/document/8206351/)]
