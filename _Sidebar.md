@@ -1,0 +1,1 @@
+  <a href="https://github.com/geez0x1/CompliantJointToolbox/wiki/About"><img src="https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CJT_logo.svg" alt="Getting Started" width="150px"></a>  
