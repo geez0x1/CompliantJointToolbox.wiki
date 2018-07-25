@@ -50,4 +50,5 @@ If you are using the _Compliant Joint Toolbox_ in your work, please reference it
 
 * Roozing, Wesley, et al. "Comparison of open-loop and closed-loop disturbance observers for series elastic actuators." Intelligent Robots and Systems (IROS), 2016 IEEE/RSJ International Conference on. IEEE, 2016. [[link](https://ieeexplore.ieee.org/abstract/document/7759565/)]
 
-
+## Acknowledgements
+This work has received financial support by the European Research Council projects [WALK-MAN](http://www.walk-man.eu/)(no. 611832),  [CENTAURO](http://centauro-project.eu/)(no. 644839) and  [CogIMon](https://cogimon.eu)(no. 644727).
