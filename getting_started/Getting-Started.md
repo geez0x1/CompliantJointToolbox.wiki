@@ -1,5 +1,7 @@
 ### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> Getting Started
 
+This guide shows how to get started with the _Compliant Joint Toolbox_ if you are already using MATLAB. If not, you may wish to check out the [Compute Capsule on Code Ocean](https://codeocean.com/2018/08/02/compliant-joint-toolbox-capsule/).
+
 ## Obtain the Toolbox
 
 If you have `git` installed on your machine, chose a directory, where you wish to keep the _Compliant Joint Toolbox_ code. In that directory call:
