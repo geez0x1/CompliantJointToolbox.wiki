@@ -29,15 +29,10 @@ The authors, [Jörn Malzahn](https://www.iit.it/people/jorn-malzahn) and [Wesley
 ## Citing the _Compliant Joint Toolbox_
 If you are using the _Compliant Joint Toolbox_ in your work, please reference it accordingly:
 
-```
-@misc{CJT,
-  title = {Compliant {{Joint Toolbox}}},
-  copyright = {GPL},
-  howpublished = {https://github.com/geez0x1/CompliantJointToolbox},
-  author = {Malzahn, J{\"o}rn and Roozing, Wesley},
-  year = {2016}
-}
-```
+| <a href="https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CJT_Toolbox_submission.pdf"> PDF </a>  |  Citation (<a href="https://github.com/geez0x1/CompliantJointToolbox/blob/master/bibtex_entry.txt"> BibTeX </a>)  |
+|-------|------------|
+| <a href="https://github.com/geez0x1/CompliantJointToolbox/blob/master/doc/CJT_Toolbox_submission.pdf"><img src="https://openclipart.org/download/274097/1488162608.svg" alt="PDF-Article" width="50px"></a> | Malzahn J., Roozing W., Tsagarakis N.: “The Compliant Joint Toolbox for MATLAB: An Introduction with Examples. IEEE, submitted, 2018. |
+
 
 ## Publications
 The following works have used and contributed to the current state of the _Compliant Joint Toolbox_:
