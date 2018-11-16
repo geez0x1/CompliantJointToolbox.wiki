@@ -17,5 +17,5 @@ The `datasheetGenerator` class is instantiated for a given joint class and imple
 the respective actuator. For more details, an [example](https://github.com/geez0x1/CompliantJointToolbox/wiki/Examples) explains the usage of the `datasheetGenerator` class.
 
 The figure below depicts an example datasheet that has been generated with the _Compliant Joint Toolbox_.
-
+A PDF file with this example datasheet can be examined following this [link](https://github.com/geez0x1/CompliantJointToolbox/files/2590377/Example_Joint_datasheet.pdf).
 ![Example Datasheet](https://github.com/geez0x1/CompliantJointToolbox/wiki/images/example_datasheet.PNG)
