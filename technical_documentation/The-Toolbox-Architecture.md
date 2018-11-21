@@ -16,7 +16,15 @@ The methods of the `genericJoint` class offer the conversion between discrete an
 
 The number and complexity of the relevant dynamic effects vary from actuator to actuator and depending on the user's design or control objective. The same principal dynamics lead to diverse results when parametrized differently. As indicated in the bottom center of the figure above, the `jointBuilder` class assembles parameter sets, actuator types and nonlinear dynamics into `jointModel` class definitions derived from the virtual `genericJoint` class and stores them in individual m-files. 
 
+The currently implemented linear dynamics are listed in the table below:
+
+![implemented_linear_models](https://user-images.githubusercontent.com/10830038/48855457-60e02a80-edb4-11e8-8bce-1f07ddb489e8.png)
+
+
 By default, the *Compliant Joint Toolbox* locates parameter sets in the directory `toolboxroot/params`, while the actuator model types and nonlinear terms are prototyped in `toolboxroot/model/`. The `jointBuilder` stores the created m-files in the built directory specified via the `jointBuilderBuildDir`.
+
+
+
 
 # The `datasheetGenerator` Class
 
