@@ -13,8 +13,6 @@ At this moment, the CJT includes three model blocks. Two concern the electrical 
 
 By connecting the `motorTorque` output of the electrical dynamics model to the `motorTorque` input of the mechanical dynamics model, and the `jointBus` output of the mechanical dynamics to the corresponding input on the electrical dynamics model, these blocks may be used in conjunction to simulate a full joint. In a similar way, the necessary controllers for position, torque, and current control may be cascaded.
 
-** TODO something on the mechanical mask.. **
-
 Arguably the most important model is the **JointMechanicalSubsystem**. Its mask is shown in the image below. The mask includes the joint object, settings for measurement signal filtering, input and output delays, quantisation associated with sensor resolution, input and output noise, and corresponding variances.
 <img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_mechanical_mask.png" style="width: 50%" alt="Simulink models">
 
