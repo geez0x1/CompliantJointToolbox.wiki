@@ -6,6 +6,6 @@ This page discusses the Simulink block library that is included in the _Complian
 
 <img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_models.png" alt="Simulink models">
 
-<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_models.png" alt="Simulink controllers">
+<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_controllers.png" alt="Simulink controllers">
 
-<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_models.png" alt="Simulink observers">
+<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_observers.png" alt="Simulink observers">
