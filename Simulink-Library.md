@@ -27,7 +27,7 @@ The image below shows an overview of the Simulink controller library included wi
 <img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_controllers.png" alt="Simulink controllers">
 
 ## Observers
-
+Lastly, the Simulink library included in the toolbox includes a number of observers. These include both state and disturbance observers. Some of the controllers included in the previous section include one of these observers as an integral component. Similarly, users of the toolbox can use these blocks to rapidly develop their own controllers.
 
 The image below shows an overview of the Simulink observer library included with the toolbox. For more information on each of the blocks in the library, **please refer to the in-block Help and the block masks**.
 
