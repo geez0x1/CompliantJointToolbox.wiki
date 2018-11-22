@@ -7,7 +7,7 @@ This page discusses the Simulink block library that is included in the _Complian
 ## Models
 At this moment, the CJT includes three model blocks. Two concern the electrical subsystem, and the third implements the mechanical subsystem:
 
-- **JointElectricalSubsystem**: Implements the single-phase electrical dynamics of the joint model;
+- **JointElectricalSubsystem**: Implements the single-phase electrical dynamics of the joint model, the current of which is directly proportional to the generated electromotive torque `motorTorque`;
 - **JointElectricalSubsystem with d-q axes**: Similar to _JointElectricalSubsystem_, however implements a two-phase model with separate d-q (direct and quadrature) currents;
 - **JointMechanicalSubsystem**: Implements the mechanical dynamics of the joint model.
 
