@@ -16,7 +16,7 @@ By connecting the `motorTorque` output of the electrical dynamics model to the `
 ** TODO something on the mechanical mask.. **
 
 
-<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_mechanical_mask.png" width="50%" alt="Simulink models">
+<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_mechanical_mask.png" style="width: 50%; margin: 0 auto;" alt="Simulink models">
 
 The image below shows an overview of the Simulink model library included with the toolbox. For more information on each of the blocks in the library, **please refer to the in-block Help and the block masks**.
 
