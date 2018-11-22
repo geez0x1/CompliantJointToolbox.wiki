@@ -13,6 +13,11 @@ At this moment, the CJT includes three model blocks. Two concern the electrical 
 
 By connecting the `motorTorque` output of the electrical dynamics model to the `motorTorque` input of the mechanical dynamics model, and the `jointBus` output of the mechanical dynamics to the corresponding input on the electrical dynamics model, these blocks may be used in conjunction to simulate a full joint. In a similar way, the necessary controllers for position, torque, and current control may be cascaded.
 
+** TODO something on the mechanical mask.. **
+
+
+<img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_mechanical_mask.png" width="50%" alt="Simulink models">
+
 The image below shows an overview of the Simulink model library included with the toolbox. For more information on each of the blocks in the library, **please refer to the in-block Help and the block masks**.
 
 <img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_models.png" alt="Simulink models">
