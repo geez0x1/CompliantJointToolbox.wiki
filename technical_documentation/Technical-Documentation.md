@@ -14,6 +14,9 @@ Explains how the toolbox is organized in different directories. ([read more](htt
 ## [Actuator Analysis](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis)
 This section of the Wiki explains, how the _Compliant Joint Toolbox_ can be used for model based analysis and control development of compliant actuators. ([read more](https://github.com/geez0x1/CompliantJointToolbox/wiki/Actuator-Analysis))
 
+## [Simulink Library](https://github.com/geez0x1/CompliantJointToolbox/wiki/Simulink-Library)
+Discusses the Simulink block library that is included in the _Compliant Joint Toolbox_. ([read more](https://github.com/geez0x1/CompliantJointToolbox/wiki/Simulink-Library))
+
 ## [Interfacing with Hardware](https://github.com/geez0x1/CompliantJointToolbox/wiki/Interfacing-with-Hardware)
 Briefly describes how the _Compliant Joint Toolbox_ can be used to interface actuator hardware. ([read more](https://github.com/geez0x1/CompliantJointToolbox/wiki/Interfacing-with-Hardware))
 
