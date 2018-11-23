@@ -26,7 +26,7 @@ In terms of controllers, there are again two classes; current controllers, and t
 
 A total of 8 torque controllers are included with the toolbox, along with a template controller which allows users to quickly prototype their controllers within the toolbox architecture.
 
-The image below shows an overview of the Simulink controller library included with the toolbox. For more information on each of the blocks in the library, **please refer to the in-block Help and the block masks**.
+The image below shows an overview of the Simulink controller library included with the toolbox. For more information on each of the blocks in the library, **please refer to the in-block >Help< and the block masks**.
 
 <img src="https://github.com/geez0x1/CompliantJointToolbox/wiki/images/simulink_controllers.png" alt="Simulink controllers">
 
