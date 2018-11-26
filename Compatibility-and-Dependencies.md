@@ -1,8 +1,8 @@
 ### [Home](https://github.com/geez0x1/CompliantJointToolbox/wiki) -> [Technical Documentation](https://github.com/geez0x1/CompliantJointToolbox/wiki/Technical-Documentation) -> Compatibility and Dependencies
 ## Compatibility with different OS
 
-The Toolbox has been tested on the following operating systems:
-* Ubuntu 16.04
+The Toolbox has been tested on MATLAB on the following operating systems:
+* Ubuntu 16.04 / 18.04
 * Windows 7
 * Windows 10
 
