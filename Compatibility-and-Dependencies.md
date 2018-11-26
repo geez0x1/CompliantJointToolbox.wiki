@@ -3,6 +3,7 @@
 
 The Toolbox has been tested on MATLAB on the following operating systems:
 * Ubuntu 16.04 / 18.04
+* Debian GNU/Linux 9
 * Windows 7
 * Windows 10
 
