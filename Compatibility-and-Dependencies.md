@@ -15,7 +15,7 @@ The Toolbox has been tested on the following MATLAB Versions:
 * 2017a
 * 2016a
 
-We have not tried to use the _Compliant Joint Toolbox_ with earlier versions.
+We have used the _Compliant Joint Toolbox_ on versions down to 2014a, however, we do not actively support those and bugs may exist. If you would like to use the toolbox on such an older MATLAB version, and intend on using the Simulink components, remember to adjust your Simulink preferences so it will not actively refuse to open the models, which are saved for compatibility down to 2016a.
 
 ## Dependencies
 The _Compliant Joint Toolbox_ has the following dependencies:
